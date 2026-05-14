@@ -4,7 +4,10 @@
 This project analyzes customer complaint categories using a real-world banking complaint dataset in Microsoft Excel.
 
 ## Dataset Source
-This project uses a banking customer complaint dataset sourced from Kaggle and inspired by CFPB complaint data.
+This project uses a real-world banking customer complaint dataset sourced from Kaggle and inspired by CFPB complaint data.
+
+Kaggle Dataset:
+https://www.kaggle.com/datasets/adhamelkomy/bank-customer-complaint-analysis
 
 ## Dataset Details
 - 162,000+ customer complaint records
